@@ -33,6 +33,8 @@ The parent that understands the requirements selects a base, borrows compatible 
 
 Keep the contract proportional to the task — never invent layers or abstractions without a current need (*Laziness Protocol*).
 
+When presenting a design in chat for human review, lead with a scannable checklist of key decisions, module responsibilities, core boundaries, and tradeoffs. Keep full function signatures and pseudocode in the saved design doc (or `.scratch/design/`), showing them inline only when an interface shape itself is contested.
+
 ### Shared Architectural Vocabulary
 Prefer exact terms over vague labels ("component", "service", "layer"):
 - **Module / Interface / Depth:** hidden complexity behind a small, honest public contract; deep > shallow.

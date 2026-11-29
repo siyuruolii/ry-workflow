@@ -33,6 +33,7 @@ When confirmed context changes, tell affected workers explicitly what changed. W
   - **Independent or stacked PRs:** ship each verified slice as its own PR (stacking dependent branches explicitly per Playbooks 8 & 10).
 - **Fresh workers by default:** give follow-ups, retries, or new slices to a fresh worker with the updated brief and prior evidence; reuse an existing worker only when its live checkout or running process is costly to move.
 - **Verify before integrating:** wait for active writers to finish before staging, switching branches, or reviewing. Inspect the real diff and check outputs before committing.
+- **Right-size intermediate slice checks:** at intermediate slice and re-verification handoffs across parallel workers or worktrees, run targeted tests for touched modules plus the repo's fast check tier (e.g., `--fast`, static checks, in-memory unit tests). Reserve slow E2E, subprocess, and full eval suites for integration-branch sign-off or PR CI unless the slice directly modifies startup, IPC, or E2E boundaries that need local confirmation.
 
 ## Cross-Model / Cross-Host Second Opinion (`advisor`)
 
