@@ -17,7 +17,7 @@ Explain how the current codebase behaves and why, backed by primary evidence. Th
 ## 2. Trace Behavior & History
 
 1. Read `GLOSSARY.md` and relevant ADRs first (if present) so terms match the project's domain model.
-2. Trace the real execution chain in code: entrypoints, callers, data shapes, state ownership, failure paths, and existing protections. Record the exact branch and commit SHA read.
+2. Trace the real execution chain in code: entrypoints, callers, data shapes, state ownership, failure paths, and existing protections. Treat comments, docstrings, and prose docs as clues rather than truth — verify against executable code and explicitly flag any comment drift. Record the exact branch and commit SHA read.
 3. Check available history (`git log`, `git blame`, commit messages, linked PRs/issues, ADRs, incident notes) to find why constraints exist, and state whether each old constraint still applies.
 
 ## 3. Evidence Discipline & Output

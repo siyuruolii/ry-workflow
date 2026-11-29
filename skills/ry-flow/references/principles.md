@@ -8,7 +8,7 @@ Consult this list during multi-step work. The user can also invoke any principle
 
 1. **Laziness Protocol / 最小改动**
    - *When:* Sizing a diff, refactoring, or tempted to add abstractions, flags, or layers.
-   - *Rule:* Bias toward deletion and the smallest change that solves the actual problem. Do not build for hypothetical future callers.
+   - *Rule:* Minimize **system-wide complexity**, not local diff line count: bias toward deletion and clean root changes over tactical local workarounds that push complexity onto callers or duplicate truth. Do not build speculative abstractions for hypothetical future callers.
 2. **Subtract Before You Add / 先减后加**
    - *When:* Extending, refactoring, or rewriting existing code.
    - *Rule:* Remove dead code, obsolete adapters, and stale branches first, then build on the simpler base.

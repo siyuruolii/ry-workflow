@@ -31,7 +31,7 @@ The parent that understands the requirements selects a base, borrows compatible 
 - **Error handling, compatibility, and migration/rollback plan** (explicit backup/rollback strategy for `one-way` migrations; migrate callers and delete legacy paths cleanly)
 - **Verification plan** (what tests or live checks prove each requirement)
 
-Keep the contract proportional to the task — never invent layers or abstractions without a current need (*Laziness Protocol*).
+Design **strategically for whole-system coherence**, not as a tactical patch for one caller: keep future evolution cheap through clean data shapes, deep modules, and replaceable seams while still avoiding speculative abstractions without a current need (*Laziness Protocol*).
 
 When presenting a design in chat for human review, lead with a scannable checklist of key decisions, module responsibilities, core boundaries, and tradeoffs. Keep full function signatures and pseudocode in the saved design doc (or `.scratch/design/`), showing them inline only when an interface shape itself is contested.
 
