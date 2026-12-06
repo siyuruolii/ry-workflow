@@ -81,5 +81,6 @@ Skip stages whose outputs are already settled: agreed requirements, approved des
 3. **Product vs. technical ownership.** Take product decisions (user-visible behavior, kept data, safety boundaries, compatibility, cost, scope) to the user. Make internal technical decisions yourself unless the user wants to choose.
 4. **Honest status reporting.** Keep `merged`, `ready-for-merge`, `partial`, `blocked`, and `unverified` distinct. Never present unverified work as done.
 5. **Stay within the requested stop.** A request to discuss, plan, edit locally, or open a PR stops there unless the user authorizes the next gate.
+6. **Mid-session steering is input, not coding authorization.** Within an active `ry-flow` session, when a sub-topic is `M`/`L` (multi-file, persistence, protocol, or behavior change), treat brief user cues (e.g., "do X first", "pick option Y") as priority or option input only, not authorization to jump into `ry-implement`. Route it through `ry-design` / `ry-plan` (Gates 1–2) and obtain explicit slice or implementation approval before editing source files.
 
 To resume interrupted work, inspect live Git, tracker, PR state, and the latest `handoff/` or `docs/decisions-*.md` notes, then continue from the first unmet gate. A new commit head invalidates prior CI, review, and merge approval for the changed behavior.
